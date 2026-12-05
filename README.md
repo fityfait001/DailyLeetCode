@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/fityfait001/DailyLeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/fityfait001/DailyLeetCode/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/fityfait001/DailyLeetCode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/fityfait001/DailyLeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/fityfait001/DailyLeetCode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/fityfait001/DailyLeetCode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/fityfait001/DailyLeetCode/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/fityfait001/DailyLeetCode/tree/master/0048-rotate-image) |
 | [0130-surrounded-regions](https://github.com/fityfait001/DailyLeetCode/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/fityfait001/DailyLeetCode/tree/master/0733-flood-fill) |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/fityfait001/DailyLeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/fityfait001/DailyLeetCode/tree/master/0050-powx-n) |
 | [0096-unique-binary-search-trees](https://github.com/fityfait001/DailyLeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0231-power-of-two](https://github.com/fityfait001/DailyLeetCode/tree/master/0231-power-of-two) |
