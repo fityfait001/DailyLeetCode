@@ -3,8 +3,8 @@ public:
     long long maxProduct(vector<int>& nums) {
         int n=nums.size();
         for (int i = 0; i < nums.size(); i++) {
-    nums[i] = abs(nums[i]);
-}
+            nums[i] = abs(nums[i]);
+        }
         long long maxi=*max_element(nums.begin(),nums.end());
         int i=0;
         for(auto it:nums){
