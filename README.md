@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/fityfait001/DailyLeetCode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/fityfait001/DailyLeetCode/tree/master/0735-asteroid-collision) |
 | [0789-escape-the-ghosts](https://github.com/fityfait001/DailyLeetCode/tree/master/0789-escape-the-ghosts) |
+| [0812-largest-triangle-area](https://github.com/fityfait001/DailyLeetCode/tree/master/0812-largest-triangle-area) |
 | [0877-stone-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/fityfait001/DailyLeetCode/tree/master/0907-sum-of-subarray-minimums) |
 | [0910-smallest-range-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0910-smallest-range-ii) |
@@ -518,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/fityfait001/DailyLeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0780-reaching-points](https://github.com/fityfait001/DailyLeetCode/tree/master/0780-reaching-points) |
 | [0789-escape-the-ghosts](https://github.com/fityfait001/DailyLeetCode/tree/master/0789-escape-the-ghosts) |
+| [0812-largest-triangle-area](https://github.com/fityfait001/DailyLeetCode/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/fityfait001/DailyLeetCode/tree/master/0836-rectangle-overlap) |
 | [0858-mirror-reflection](https://github.com/fityfait001/DailyLeetCode/tree/master/0858-mirror-reflection) |
 | [0869-reordered-power-of-2](https://github.com/fityfait001/DailyLeetCode/tree/master/0869-reordered-power-of-2) |
@@ -870,6 +872,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0223-rectangle-area](https://github.com/fityfait001/DailyLeetCode/tree/master/0223-rectangle-area) |
 | [0593-valid-square](https://github.com/fityfait001/DailyLeetCode/tree/master/0593-valid-square) |
+| [0812-largest-triangle-area](https://github.com/fityfait001/DailyLeetCode/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/fityfait001/DailyLeetCode/tree/master/0836-rectangle-overlap) |
 | [0858-mirror-reflection](https://github.com/fityfait001/DailyLeetCode/tree/master/0858-mirror-reflection) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/fityfait001/DailyLeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -915,4 +918,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/fityfait001/DailyLeetCode/tree/master/1492-the-kth-factor-of-n) |
+## Polygons
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/fityfait001/DailyLeetCode/tree/master/0812-largest-triangle-area) |
 <!---LeetCode Topics End-->
