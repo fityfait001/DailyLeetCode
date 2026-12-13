@@ -430,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/fityfait001/DailyLeetCode/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0140-word-break-ii) |
+| [0357-count-numbers-with-unique-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0949-largest-time-for-given-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0949-largest-time-for-given-digits) |
 ## Binary Search Tree
 |  |
@@ -564,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/fityfait001/DailyLeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/fityfait001/DailyLeetCode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/fityfait001/DailyLeetCode/tree/master/0343-integer-break) |
+| [0357-count-numbers-with-unique-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0365-water-and-jug-problem](https://github.com/fityfait001/DailyLeetCode/tree/master/0365-water-and-jug-problem) |
 | [0372-super-pow](https://github.com/fityfait001/DailyLeetCode/tree/master/0372-super-pow) |
 | [0390-elimination-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0390-elimination-game) |
@@ -739,6 +741,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/fityfait001/DailyLeetCode/tree/master/0279-perfect-squares) |
 | [0313-super-ugly-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0313-super-ugly-number) |
 | [0343-integer-break](https://github.com/fityfait001/DailyLeetCode/tree/master/0343-integer-break) |
+| [0357-count-numbers-with-unique-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0396-rotate-function](https://github.com/fityfait001/DailyLeetCode/tree/master/0396-rotate-function) |
 | [0413-arithmetic-slices](https://github.com/fityfait001/DailyLeetCode/tree/master/0413-arithmetic-slices) |
 | [0542-01-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0542-01-matrix) |
