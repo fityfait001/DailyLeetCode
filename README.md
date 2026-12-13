@@ -486,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/0728-self-dividing-numbers) |
 | [0754-reach-a-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0754-reach-a-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/fityfait001/DailyLeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0780-reaching-points](https://github.com/fityfait001/DailyLeetCode/tree/master/0780-reaching-points) |
 | [0877-stone-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/fityfait001/DailyLeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/fityfait001/DailyLeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -706,12 +707,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/fityfait001/DailyLeetCode/tree/master/0365-water-and-jug-problem) |
+| [0780-reaching-points](https://github.com/fityfait001/DailyLeetCode/tree/master/0780-reaching-points) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/fityfait001/DailyLeetCode/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2427-number-of-common-factors](https://github.com/fityfait001/DailyLeetCode/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/fityfait001/DailyLeetCode/tree/master/0365-water-and-jug-problem) |
+| [0780-reaching-points](https://github.com/fityfait001/DailyLeetCode/tree/master/0780-reaching-points) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/fityfait001/DailyLeetCode/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2427-number-of-common-factors](https://github.com/fityfait001/DailyLeetCode/tree/master/2427-number-of-common-factors) |
 ## Divide and Conquer
