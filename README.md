@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0313-super-ugly-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0313-super-ugly-number) |
 | [0330-patching-array](https://github.com/fityfait001/DailyLeetCode/tree/master/0330-patching-array) |
 | [0396-rotate-function](https://github.com/fityfait001/DailyLeetCode/tree/master/0396-rotate-function) |
+| [0413-arithmetic-slices](https://github.com/fityfait001/DailyLeetCode/tree/master/0413-arithmetic-slices) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/fityfait001/DailyLeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0477-total-hamming-distance](https://github.com/fityfait001/DailyLeetCode/tree/master/0477-total-hamming-distance) |
@@ -478,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/fityfait001/DailyLeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/fityfait001/DailyLeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0413-arithmetic-slices](https://github.com/fityfait001/DailyLeetCode/tree/master/0413-arithmetic-slices) |
 ## Math
 |  |
 | ------- |
@@ -654,6 +656,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0313-super-ugly-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0313-super-ugly-number) |
 | [0343-integer-break](https://github.com/fityfait001/DailyLeetCode/tree/master/0343-integer-break) |
 | [0396-rotate-function](https://github.com/fityfait001/DailyLeetCode/tree/master/0396-rotate-function) |
+| [0413-arithmetic-slices](https://github.com/fityfait001/DailyLeetCode/tree/master/0413-arithmetic-slices) |
 | [0542-01-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0542-01-matrix) |
 | [0650-2-keys-keyboard](https://github.com/fityfait001/DailyLeetCode/tree/master/0650-2-keys-keyboard) |
 | [0877-stone-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0877-stone-game) |
