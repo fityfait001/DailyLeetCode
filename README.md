@@ -448,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/fityfait001/DailyLeetCode/tree/master/0069-sqrtx) |
 | [0096-unique-binary-search-trees](https://github.com/fityfait001/DailyLeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0166-fraction-to-recurring-decimal](https://github.com/fityfait001/DailyLeetCode/tree/master/0166-fraction-to-recurring-decimal) |
+| [0172-factorial-trailing-zeroes](https://github.com/fityfait001/DailyLeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0231-power-of-two](https://github.com/fityfait001/DailyLeetCode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0263-ugly-number) |
 | [0279-perfect-squares](https://github.com/fityfait001/DailyLeetCode/tree/master/0279-perfect-squares) |
