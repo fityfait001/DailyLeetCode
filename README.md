@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0140-word-break-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/fityfait001/DailyLeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/fityfait001/DailyLeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0238-product-of-array-except-self](https://github.com/fityfait001/DailyLeetCode/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/fityfait001/DailyLeetCode/tree/master/0260-single-number-iii) |
 | [0313-super-ugly-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0313-super-ugly-number) |
 | [0330-patching-array](https://github.com/fityfait001/DailyLeetCode/tree/master/0330-patching-array) |
@@ -841,6 +842,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/fityfait001/DailyLeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0238-product-of-array-except-self](https://github.com/fityfait001/DailyLeetCode/tree/master/0238-product-of-array-except-self) |
 | [1732-find-the-highest-altitude](https://github.com/fityfait001/DailyLeetCode/tree/master/1732-find-the-highest-altitude) |
 ## Bit Manipulation
 |  |
