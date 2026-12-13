@@ -623,6 +623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1362-closest-divisors](https://github.com/fityfait001/DailyLeetCode/tree/master/1362-closest-divisors) |
 | [1390-four-divisors](https://github.com/fityfait001/DailyLeetCode/tree/master/1390-four-divisors) |
 | [1447-simplified-fractions](https://github.com/fityfait001/DailyLeetCode/tree/master/1447-simplified-fractions) |
+| [1486-xor-operation-in-an-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [1492-the-kth-factor-of-n](https://github.com/fityfait001/DailyLeetCode/tree/master/1492-the-kth-factor-of-n) |
 | [1518-water-bottles](https://github.com/fityfait001/DailyLeetCode/tree/master/1518-water-bottles) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/fityfait001/DailyLeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -856,6 +857,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1009-complement-of-base-10-integer](https://github.com/fityfait001/DailyLeetCode/tree/master/1009-complement-of-base-10-integer) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/fityfait001/DailyLeetCode/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/fityfait001/DailyLeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
+| [1486-xor-operation-in-an-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
