@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/fityfait001/DailyLeetCode/tree/master/1260-shift-2d-grid) |
 | [1266-minimum-time-visiting-all-points](https://github.com/fityfait001/DailyLeetCode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1390-four-divisors](https://github.com/fityfait001/DailyLeetCode/tree/master/1390-four-divisors) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/fityfait001/DailyLeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/2094-finding-3-digit-even-numbers) |
@@ -618,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/fityfait001/DailyLeetCode/tree/master/1323-maximum-69-number) |
 | [1362-closest-divisors](https://github.com/fityfait001/DailyLeetCode/tree/master/1362-closest-divisors) |
+| [1390-four-divisors](https://github.com/fityfait001/DailyLeetCode/tree/master/1390-four-divisors) |
 | [1447-simplified-fractions](https://github.com/fityfait001/DailyLeetCode/tree/master/1447-simplified-fractions) |
 | [1492-the-kth-factor-of-n](https://github.com/fityfait001/DailyLeetCode/tree/master/1492-the-kth-factor-of-n) |
 | [1518-water-bottles](https://github.com/fityfait001/DailyLeetCode/tree/master/1518-water-bottles) |
@@ -1032,6 +1034,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1362-closest-divisors](https://github.com/fityfait001/DailyLeetCode/tree/master/1362-closest-divisors) |
+| [1390-four-divisors](https://github.com/fityfait001/DailyLeetCode/tree/master/1390-four-divisors) |
 | [1492-the-kth-factor-of-n](https://github.com/fityfait001/DailyLeetCode/tree/master/1492-the-kth-factor-of-n) |
 ## Polygons
 |  |
@@ -1066,6 +1069,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1175-prime-arrangements](https://github.com/fityfait001/DailyLeetCode/tree/master/1175-prime-arrangements) |
+| [1390-four-divisors](https://github.com/fityfait001/DailyLeetCode/tree/master/1390-four-divisors) |
 ## Prime Number Sieve
 |  |
 | ------- |
