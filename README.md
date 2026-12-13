@@ -522,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/fityfait001/DailyLeetCode/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/fityfait001/DailyLeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0470-implement-rand10-using-rand7](https://github.com/fityfait001/DailyLeetCode/tree/master/0470-implement-rand10-using-rand7) |
 | [0477-total-hamming-distance](https://github.com/fityfait001/DailyLeetCode/tree/master/0477-total-hamming-distance) |
 | [0492-construct-the-rectangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0492-construct-the-rectangle) |
 | [0507-perfect-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0507-perfect-number) |
@@ -960,4 +961,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0976-largest-perimeter-triangle) |
+## Rejection Sampling
+|  |
+| ------- |
+| [0470-implement-rand10-using-rand7](https://github.com/fityfait001/DailyLeetCode/tree/master/0470-implement-rand10-using-rand7) |
+## Randomized
+|  |
+| ------- |
+| [0470-implement-rand10-using-rand7](https://github.com/fityfait001/DailyLeetCode/tree/master/0470-implement-rand10-using-rand7) |
+## Probability and Statistics
+|  |
+| ------- |
+| [0470-implement-rand10-using-rand7](https://github.com/fityfait001/DailyLeetCode/tree/master/0470-implement-rand10-using-rand7) |
 <!---LeetCode Topics End-->
