@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/fityfait001/DailyLeetCode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/fityfait001/DailyLeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/fityfait001/DailyLeetCode/tree/master/0067-add-binary) |
 | [0131-palindrome-partitioning](https://github.com/fityfait001/DailyLeetCode/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0140-word-break-ii) |
 | [0166-fraction-to-recurring-decimal](https://github.com/fityfait001/DailyLeetCode/tree/master/0166-fraction-to-recurring-decimal) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/fityfait001/DailyLeetCode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0258-add-digits) |
 | [0735-asteroid-collision](https://github.com/fityfait001/DailyLeetCode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/fityfait001/DailyLeetCode/tree/master/0844-backspace-string-compare) |
@@ -470,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/fityfait001/DailyLeetCode/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/fityfait001/DailyLeetCode/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/fityfait001/DailyLeetCode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/fityfait001/DailyLeetCode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/fityfait001/DailyLeetCode/tree/master/0069-sqrtx) |
 | [0096-unique-binary-search-trees](https://github.com/fityfait001/DailyLeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0166-fraction-to-recurring-decimal](https://github.com/fityfait001/DailyLeetCode/tree/master/0166-fraction-to-recurring-decimal) |
@@ -718,6 +721,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/fityfait001/DailyLeetCode/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/fityfait001/DailyLeetCode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/fityfait001/DailyLeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/fityfait001/DailyLeetCode/tree/master/0222-count-complete-tree-nodes) |
