@@ -467,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/fityfait001/DailyLeetCode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/fityfait001/DailyLeetCode/tree/master/0343-integer-break) |
 | [0365-water-and-jug-problem](https://github.com/fityfait001/DailyLeetCode/tree/master/0365-water-and-jug-problem) |
+| [0372-super-pow](https://github.com/fityfait001/DailyLeetCode/tree/master/0372-super-pow) |
 | [0441-arranging-coins](https://github.com/fityfait001/DailyLeetCode/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/fityfait001/DailyLeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0507-perfect-number) |
@@ -700,6 +701,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/fityfait001/DailyLeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0372-super-pow](https://github.com/fityfait001/DailyLeetCode/tree/master/0372-super-pow) |
 ## Graph Theory
 |  |
 | ------- |
@@ -794,4 +796,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/fityfait001/DailyLeetCode/tree/master/0365-water-and-jug-problem) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/fityfait001/DailyLeetCode/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/fityfait001/DailyLeetCode/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
