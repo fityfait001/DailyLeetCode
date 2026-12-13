@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0733-flood-fill](https://github.com/fityfait001/DailyLeetCode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/fityfait001/DailyLeetCode/tree/master/0735-asteroid-collision) |
+| [0775-global-and-local-inversions](https://github.com/fityfait001/DailyLeetCode/tree/master/0775-global-and-local-inversions) |
 | [0789-escape-the-ghosts](https://github.com/fityfait001/DailyLeetCode/tree/master/0789-escape-the-ghosts) |
 | [0812-largest-triangle-area](https://github.com/fityfait001/DailyLeetCode/tree/master/0812-largest-triangle-area) |
 | [0877-stone-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0877-stone-game) |
@@ -548,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/0728-self-dividing-numbers) |
 | [0754-reach-a-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0754-reach-a-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/fityfait001/DailyLeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0775-global-and-local-inversions](https://github.com/fityfait001/DailyLeetCode/tree/master/0775-global-and-local-inversions) |
 | [0780-reaching-points](https://github.com/fityfait001/DailyLeetCode/tree/master/0780-reaching-points) |
 | [0789-escape-the-ghosts](https://github.com/fityfait001/DailyLeetCode/tree/master/0789-escape-the-ghosts) |
 | [0812-largest-triangle-area](https://github.com/fityfait001/DailyLeetCode/tree/master/0812-largest-triangle-area) |
