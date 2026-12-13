@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0402-remove-k-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/fityfait001/DailyLeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/0415-add-strings) |
+| [0504-base-7](https://github.com/fityfait001/DailyLeetCode/tree/master/0504-base-7) |
 | [0537-complex-number-multiplication](https://github.com/fityfait001/DailyLeetCode/tree/master/0537-complex-number-multiplication) |
 | [0592-fraction-addition-and-subtraction](https://github.com/fityfait001/DailyLeetCode/tree/master/0592-fraction-addition-and-subtraction) |
 | [0640-solve-the-equation](https://github.com/fityfait001/DailyLeetCode/tree/master/0640-solve-the-equation) |
@@ -549,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0470-implement-rand10-using-rand7](https://github.com/fityfait001/DailyLeetCode/tree/master/0470-implement-rand10-using-rand7) |
 | [0477-total-hamming-distance](https://github.com/fityfait001/DailyLeetCode/tree/master/0477-total-hamming-distance) |
 | [0492-construct-the-rectangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0492-construct-the-rectangle) |
+| [0504-base-7](https://github.com/fityfait001/DailyLeetCode/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0507-perfect-number) |
 | [0537-complex-number-multiplication](https://github.com/fityfait001/DailyLeetCode/tree/master/0537-complex-number-multiplication) |
 | [0592-fraction-addition-and-subtraction](https://github.com/fityfait001/DailyLeetCode/tree/master/0592-fraction-addition-and-subtraction) |
