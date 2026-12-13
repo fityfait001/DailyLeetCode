@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0542-01-matrix) |
 | [0566-reshape-the-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0566-reshape-the-matrix) |
+| [0598-range-addition-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0598-range-addition-ii) |
 | [0622-design-circular-queue](https://github.com/fityfait001/DailyLeetCode/tree/master/0622-design-circular-queue) |
 | [0733-flood-fill](https://github.com/fityfait001/DailyLeetCode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/fityfait001/DailyLeetCode/tree/master/0735-asteroid-collision) |
@@ -507,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0492-construct-the-rectangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0492-construct-the-rectangle) |
 | [0507-perfect-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0507-perfect-number) |
 | [0593-valid-square](https://github.com/fityfait001/DailyLeetCode/tree/master/0593-valid-square) |
+| [0598-range-addition-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0598-range-addition-ii) |
 | [0633-sum-of-square-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0650-2-keys-keyboard](https://github.com/fityfait001/DailyLeetCode/tree/master/0650-2-keys-keyboard) |
 | [0728-self-dividing-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/0728-self-dividing-numbers) |
