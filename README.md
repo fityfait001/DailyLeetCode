@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/fityfait001/DailyLeetCode/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/fityfait001/DailyLeetCode/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/fityfait001/DailyLeetCode/tree/master/0907-sum-of-subarray-minimums) |
+| [1006-clumsy-factorial](https://github.com/fityfait001/DailyLeetCode/tree/master/1006-clumsy-factorial) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/fityfait001/DailyLeetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1019-next-greater-node-in-linked-list](https://github.com/fityfait001/DailyLeetCode/tree/master/1019-next-greater-node-in-linked-list) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/fityfait001/DailyLeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0640-solve-the-equation](https://github.com/fityfait001/DailyLeetCode/tree/master/0640-solve-the-equation) |
 | [0735-asteroid-collision](https://github.com/fityfait001/DailyLeetCode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/fityfait001/DailyLeetCode/tree/master/0844-backspace-string-compare) |
+| [1006-clumsy-factorial](https://github.com/fityfait001/DailyLeetCode/tree/master/1006-clumsy-factorial) |
 | [1260-shift-2d-grid](https://github.com/fityfait001/DailyLeetCode/tree/master/1260-shift-2d-grid) |
 | [1518-water-bottles](https://github.com/fityfait001/DailyLeetCode/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/fityfait001/DailyLeetCode/tree/master/1688-count-of-matches-in-tournament) |
@@ -573,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0970-powerful-integers](https://github.com/fityfait001/DailyLeetCode/tree/master/0970-powerful-integers) |
 | [0976-largest-perimeter-triangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [0991-broken-calculator](https://github.com/fityfait001/DailyLeetCode/tree/master/0991-broken-calculator) |
+| [1006-clumsy-factorial](https://github.com/fityfait001/DailyLeetCode/tree/master/1006-clumsy-factorial) |
 | [1025-divisor-game](https://github.com/fityfait001/DailyLeetCode/tree/master/1025-divisor-game) |
 | [1037-valid-boomerang](https://github.com/fityfait001/DailyLeetCode/tree/master/1037-valid-boomerang) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
