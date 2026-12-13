@@ -375,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/fityfait001/DailyLeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/fityfait001/DailyLeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0754-reach-a-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0754-reach-a-number) |
+| [0878-nth-magical-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0878-nth-magical-number) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/fityfait001/DailyLeetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/fityfait001/DailyLeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Database
@@ -494,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0858-mirror-reflection](https://github.com/fityfait001/DailyLeetCode/tree/master/0858-mirror-reflection) |
 | [0869-reordered-power-of-2](https://github.com/fityfait001/DailyLeetCode/tree/master/0869-reordered-power-of-2) |
 | [0877-stone-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0877-stone-game) |
+| [0878-nth-magical-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0878-nth-magical-number) |
 | [1137-n-th-tribonacci-number](https://github.com/fityfait001/DailyLeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/fityfait001/DailyLeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1518-water-bottles](https://github.com/fityfait001/DailyLeetCode/tree/master/1518-water-bottles) |
@@ -842,4 +844,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0858-mirror-reflection](https://github.com/fityfait001/DailyLeetCode/tree/master/0858-mirror-reflection) |
+| [0878-nth-magical-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0878-nth-magical-number) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [0878-nth-magical-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0878-nth-magical-number) |
 <!---LeetCode Topics End-->
