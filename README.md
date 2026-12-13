@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/fityfait001/DailyLeetCode/tree/master/1020-number-of-enclaves) |
 | [1131-maximum-of-absolute-value-expression](https://github.com/fityfait001/DailyLeetCode/tree/master/1131-maximum-of-absolute-value-expression) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/fityfait001/DailyLeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
+| [1250-check-if-it-is-a-good-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1250-check-if-it-is-a-good-array) |
 | [1260-shift-2d-grid](https://github.com/fityfait001/DailyLeetCode/tree/master/1260-shift-2d-grid) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/fityfait001/DailyLeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -513,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/fityfait001/DailyLeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/fityfait001/DailyLeetCode/tree/master/1201-ugly-number-iii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/fityfait001/DailyLeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
+| [1250-check-if-it-is-a-good-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1250-check-if-it-is-a-good-array) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/fityfait001/DailyLeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1518-water-bottles](https://github.com/fityfait001/DailyLeetCode/tree/master/1518-water-bottles) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/fityfait001/DailyLeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -731,6 +733,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0258-add-digits) |
 | [0858-mirror-reflection](https://github.com/fityfait001/DailyLeetCode/tree/master/0858-mirror-reflection) |
 | [1201-ugly-number-iii](https://github.com/fityfait001/DailyLeetCode/tree/master/1201-ugly-number-iii) |
+| [1250-check-if-it-is-a-good-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1250-check-if-it-is-a-good-array) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/fityfait001/DailyLeetCode/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2413-smallest-even-multiple](https://github.com/fityfait001/DailyLeetCode/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/fityfait001/DailyLeetCode/tree/master/2427-number-of-common-factors) |
@@ -741,6 +744,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0780-reaching-points](https://github.com/fityfait001/DailyLeetCode/tree/master/0780-reaching-points) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/fityfait001/DailyLeetCode/tree/master/1201-ugly-number-iii) |
+| [1250-check-if-it-is-a-good-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1250-check-if-it-is-a-good-array) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/fityfait001/DailyLeetCode/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2427-number-of-common-factors](https://github.com/fityfait001/DailyLeetCode/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
@@ -751,6 +755,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0858-mirror-reflection](https://github.com/fityfait001/DailyLeetCode/tree/master/0858-mirror-reflection) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/fityfait001/DailyLeetCode/tree/master/1201-ugly-number-iii) |
+| [1250-check-if-it-is-a-good-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1250-check-if-it-is-a-good-array) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/fityfait001/DailyLeetCode/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2427-number-of-common-factors](https://github.com/fityfait001/DailyLeetCode/tree/master/2427-number-of-common-factors) |
 ## Divide and Conquer
@@ -852,10 +857,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/fityfait001/DailyLeetCode/tree/master/0365-water-and-jug-problem) |
+| [1250-check-if-it-is-a-good-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1250-check-if-it-is-a-good-array) |
 ## Extended Euclidean Algorithm
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/fityfait001/DailyLeetCode/tree/master/0365-water-and-jug-problem) |
+| [1250-check-if-it-is-a-good-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1250-check-if-it-is-a-good-array) |
 ## Euler's Totient Function
 |  |
 | ------- |
