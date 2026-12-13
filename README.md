@@ -584,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1104-path-in-zigzag-labelled-binary-tree](https://github.com/fityfait001/DailyLeetCode/tree/master/1104-path-in-zigzag-labelled-binary-tree) |
 | [1131-maximum-of-absolute-value-expression](https://github.com/fityfait001/DailyLeetCode/tree/master/1131-maximum-of-absolute-value-expression) |
 | [1137-n-th-tribonacci-number](https://github.com/fityfait001/DailyLeetCode/tree/master/1137-n-th-tribonacci-number) |
+| [1175-prime-arrangements](https://github.com/fityfait001/DailyLeetCode/tree/master/1175-prime-arrangements) |
 | [1201-ugly-number-iii](https://github.com/fityfait001/DailyLeetCode/tree/master/1201-ugly-number-iii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/fityfait001/DailyLeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1250-check-if-it-is-a-good-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1250-check-if-it-is-a-good-array) |
@@ -952,6 +953,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/fityfait001/DailyLeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [1175-prime-arrangements](https://github.com/fityfait001/DailyLeetCode/tree/master/1175-prime-arrangements) |
 ## Newton's Method
 |  |
 | ------- |
@@ -1018,4 +1020,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/fityfait001/DailyLeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
+## Sieve Theory
+|  |
+| ------- |
+| [1175-prime-arrangements](https://github.com/fityfait001/DailyLeetCode/tree/master/1175-prime-arrangements) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [1175-prime-arrangements](https://github.com/fityfait001/DailyLeetCode/tree/master/1175-prime-arrangements) |
 <!---LeetCode Topics End-->
