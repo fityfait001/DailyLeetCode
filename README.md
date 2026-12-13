@@ -350,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/fityfait001/DailyLeetCode/tree/master/0069-sqrtx) |
 | [0096-unique-binary-search-trees](https://github.com/fityfait001/DailyLeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/fityfait001/DailyLeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/fityfait001/DailyLeetCode/tree/master/0099-recover-binary-search-tree) |
@@ -442,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/fityfait001/DailyLeetCode/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/fityfait001/DailyLeetCode/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/fityfait001/DailyLeetCode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/fityfait001/DailyLeetCode/tree/master/0069-sqrtx) |
 | [0096-unique-binary-search-trees](https://github.com/fityfait001/DailyLeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0231-power-of-two](https://github.com/fityfait001/DailyLeetCode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0263-ugly-number) |
@@ -754,4 +756,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/fityfait001/DailyLeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/fityfait001/DailyLeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
