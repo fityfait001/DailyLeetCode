@@ -482,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0840-magic-squares-in-grid](https://github.com/fityfait001/DailyLeetCode/tree/master/0840-magic-squares-in-grid) |
 | [0869-reordered-power-of-2](https://github.com/fityfait001/DailyLeetCode/tree/master/0869-reordered-power-of-2) |
 | [0970-powerful-integers](https://github.com/fityfait001/DailyLeetCode/tree/master/0970-powerful-integers) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/fityfait001/DailyLeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/fityfait001/DailyLeetCode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/2094-finding-3-digit-even-numbers) |
@@ -576,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [0991-broken-calculator](https://github.com/fityfait001/DailyLeetCode/tree/master/0991-broken-calculator) |
 | [1006-clumsy-factorial](https://github.com/fityfait001/DailyLeetCode/tree/master/1006-clumsy-factorial) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/fityfait001/DailyLeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1025-divisor-game](https://github.com/fityfait001/DailyLeetCode/tree/master/1025-divisor-game) |
 | [1037-valid-boomerang](https://github.com/fityfait001/DailyLeetCode/tree/master/1037-valid-boomerang) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -1012,4 +1014,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0640-solve-the-equation](https://github.com/fityfait001/DailyLeetCode/tree/master/0640-solve-the-equation) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/fityfait001/DailyLeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
