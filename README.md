@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/fityfait001/DailyLeetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1019-next-greater-node-in-linked-list](https://github.com/fityfait001/DailyLeetCode/tree/master/1019-next-greater-node-in-linked-list) |
 | [1020-number-of-enclaves](https://github.com/fityfait001/DailyLeetCode/tree/master/1020-number-of-enclaves) |
+| [1037-valid-boomerang](https://github.com/fityfait001/DailyLeetCode/tree/master/1037-valid-boomerang) |
 | [1131-maximum-of-absolute-value-expression](https://github.com/fityfait001/DailyLeetCode/tree/master/1131-maximum-of-absolute-value-expression) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/fityfait001/DailyLeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1250-check-if-it-is-a-good-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1250-check-if-it-is-a-good-array) |
@@ -533,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [0991-broken-calculator](https://github.com/fityfait001/DailyLeetCode/tree/master/0991-broken-calculator) |
 | [1025-divisor-game](https://github.com/fityfait001/DailyLeetCode/tree/master/1025-divisor-game) |
+| [1037-valid-boomerang](https://github.com/fityfait001/DailyLeetCode/tree/master/1037-valid-boomerang) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1104-path-in-zigzag-labelled-binary-tree](https://github.com/fityfait001/DailyLeetCode/tree/master/1104-path-in-zigzag-labelled-binary-tree) |
 | [1131-maximum-of-absolute-value-expression](https://github.com/fityfait001/DailyLeetCode/tree/master/1131-maximum-of-absolute-value-expression) |
@@ -886,6 +888,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0812-largest-triangle-area](https://github.com/fityfait001/DailyLeetCode/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/fityfait001/DailyLeetCode/tree/master/0836-rectangle-overlap) |
 | [0858-mirror-reflection](https://github.com/fityfait001/DailyLeetCode/tree/master/0858-mirror-reflection) |
+| [1037-valid-boomerang](https://github.com/fityfait001/DailyLeetCode/tree/master/1037-valid-boomerang) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/fityfait001/DailyLeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/fityfait001/DailyLeetCode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Primality Test
