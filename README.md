@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0592-fraction-addition-and-subtraction](https://github.com/fityfait001/DailyLeetCode/tree/master/0592-fraction-addition-and-subtraction) |
 | [0640-solve-the-equation](https://github.com/fityfait001/DailyLeetCode/tree/master/0640-solve-the-equation) |
 | [0844-backspace-string-compare](https://github.com/fityfait001/DailyLeetCode/tree/master/0844-backspace-string-compare) |
+| [0949-largest-time-for-given-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0949-largest-time-for-given-digits) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/fityfait001/DailyLeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/fityfait001/DailyLeetCode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0908-smallest-range-i](https://github.com/fityfait001/DailyLeetCode/tree/master/0908-smallest-range-i) |
 | [0910-smallest-range-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0910-smallest-range-ii) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/fityfait001/DailyLeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0949-largest-time-for-given-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0949-largest-time-for-given-digits) |
 | [0976-largest-perimeter-triangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [0994-rotting-oranges](https://github.com/fityfait001/DailyLeetCode/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/fityfait001/DailyLeetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/fityfait001/DailyLeetCode/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0140-word-break-ii) |
+| [0949-largest-time-for-given-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0949-largest-time-for-given-digits) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -642,6 +645,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0829-consecutive-numbers-sum](https://github.com/fityfait001/DailyLeetCode/tree/master/0829-consecutive-numbers-sum) |
 | [0869-reordered-power-of-2](https://github.com/fityfait001/DailyLeetCode/tree/master/0869-reordered-power-of-2) |
+| [0949-largest-time-for-given-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0949-largest-time-for-given-digits) |
 | [0970-powerful-integers](https://github.com/fityfait001/DailyLeetCode/tree/master/0970-powerful-integers) |
 | [2094-finding-3-digit-even-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2427-number-of-common-factors](https://github.com/fityfait001/DailyLeetCode/tree/master/2427-number-of-common-factors) |
