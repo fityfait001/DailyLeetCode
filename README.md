@@ -364,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/fityfait001/DailyLeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/fityfait001/DailyLeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/fityfait001/DailyLeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0400-nth-digit](https://github.com/fityfait001/DailyLeetCode/tree/master/0400-nth-digit) |
 | [0441-arranging-coins](https://github.com/fityfait001/DailyLeetCode/tree/master/0441-arranging-coins) |
 | [0450-delete-node-in-a-bst](https://github.com/fityfait001/DailyLeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/fityfait001/DailyLeetCode/tree/master/0501-find-mode-in-binary-search-tree) |
@@ -468,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0343-integer-break](https://github.com/fityfait001/DailyLeetCode/tree/master/0343-integer-break) |
 | [0365-water-and-jug-problem](https://github.com/fityfait001/DailyLeetCode/tree/master/0365-water-and-jug-problem) |
 | [0372-super-pow](https://github.com/fityfait001/DailyLeetCode/tree/master/0372-super-pow) |
+| [0400-nth-digit](https://github.com/fityfait001/DailyLeetCode/tree/master/0400-nth-digit) |
 | [0441-arranging-coins](https://github.com/fityfait001/DailyLeetCode/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/fityfait001/DailyLeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0507-perfect-number) |
