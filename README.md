@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1266-minimum-time-visiting-all-points](https://github.com/fityfait001/DailyLeetCode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1390-four-divisors](https://github.com/fityfait001/DailyLeetCode/tree/master/1390-four-divisors) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/fityfait001/DailyLeetCode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/fityfait001/DailyLeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/2094-finding-3-digit-even-numbers) |
@@ -679,6 +680,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0910-smallest-range-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0910-smallest-range-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/fityfait001/DailyLeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/fityfait001/DailyLeetCode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2094-finding-3-digit-even-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/fityfait001/DailyLeetCode/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/fityfait001/DailyLeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
