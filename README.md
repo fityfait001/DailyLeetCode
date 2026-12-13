@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/fityfait001/DailyLeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/fityfait001/DailyLeetCode/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/fityfait001/DailyLeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/fityfait001/DailyLeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/fityfait001/DailyLeetCode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/fityfait001/DailyLeetCode/tree/master/0022-generate-parentheses) |
@@ -399,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/fityfait001/DailyLeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/fityfait001/DailyLeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/fityfait001/DailyLeetCode/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/fityfait001/DailyLeetCode/tree/master/0013-roman-to-integer) |
 | [0037-sudoku-solver](https://github.com/fityfait001/DailyLeetCode/tree/master/0037-sudoku-solver) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/fityfait001/DailyLeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/fityfait001/DailyLeetCode/tree/master/0128-longest-consecutive-sequence) |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/fityfait001/DailyLeetCode/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/fityfait001/DailyLeetCode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/fityfait001/DailyLeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/fityfait001/DailyLeetCode/tree/master/0050-powx-n) |
 | [0096-unique-binary-search-trees](https://github.com/fityfait001/DailyLeetCode/tree/master/0096-unique-binary-search-trees) |
