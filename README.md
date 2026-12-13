@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1390-four-divisors](https://github.com/fityfait001/DailyLeetCode/tree/master/1390-four-divisors) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/fityfait001/DailyLeetCode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1550-three-consecutive-odds](https://github.com/fityfait001/DailyLeetCode/tree/master/1550-three-consecutive-odds) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/fityfait001/DailyLeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/2094-finding-3-digit-even-numbers) |
