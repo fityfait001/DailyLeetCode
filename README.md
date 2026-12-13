@@ -520,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/fityfait001/DailyLeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/fityfait001/DailyLeetCode/tree/master/1323-maximum-69-number) |
 | [1447-simplified-fractions](https://github.com/fityfait001/DailyLeetCode/tree/master/1447-simplified-fractions) |
+| [1492-the-kth-factor-of-n](https://github.com/fityfait001/DailyLeetCode/tree/master/1492-the-kth-factor-of-n) |
 | [1518-water-bottles](https://github.com/fityfait001/DailyLeetCode/tree/master/1518-water-bottles) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/fityfait001/DailyLeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/fityfait001/DailyLeetCode/tree/master/1688-count-of-matches-in-tournament) |
@@ -739,6 +740,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/fityfait001/DailyLeetCode/tree/master/1201-ugly-number-iii) |
 | [1250-check-if-it-is-a-good-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1250-check-if-it-is-a-good-array) |
 | [1447-simplified-fractions](https://github.com/fityfait001/DailyLeetCode/tree/master/1447-simplified-fractions) |
+| [1492-the-kth-factor-of-n](https://github.com/fityfait001/DailyLeetCode/tree/master/1492-the-kth-factor-of-n) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/fityfait001/DailyLeetCode/tree/master/2344-minimum-deletions-to-make-array-divisible) |
 | [2413-smallest-even-multiple](https://github.com/fityfait001/DailyLeetCode/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/fityfait001/DailyLeetCode/tree/master/2427-number-of-common-factors) |
@@ -889,4 +891,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0878-nth-magical-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0878-nth-magical-number) |
 | [1201-ugly-number-iii](https://github.com/fityfait001/DailyLeetCode/tree/master/1201-ugly-number-iii) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/fityfait001/DailyLeetCode/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
