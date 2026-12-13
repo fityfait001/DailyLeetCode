@@ -822,6 +822,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0476-number-complement](https://github.com/fityfait001/DailyLeetCode/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/fityfait001/DailyLeetCode/tree/master/0477-total-hamming-distance) |
 | [0672-bulb-switcher-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0672-bulb-switcher-ii) |
+| [0693-binary-number-with-alternating-bits](https://github.com/fityfait001/DailyLeetCode/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/fityfait001/DailyLeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/fityfait001/DailyLeetCode/tree/master/0868-binary-gap) |
 ## Heap (Priority Queue)
