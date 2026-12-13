@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0330-patching-array](https://github.com/fityfait001/DailyLeetCode/tree/master/0330-patching-array) |
 | [0402-remove-k-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0402-remove-k-digits) |
 | [0670-maximum-swap](https://github.com/fityfait001/DailyLeetCode/tree/master/0670-maximum-swap) |
+| [0781-rabbits-in-forest](https://github.com/fityfait001/DailyLeetCode/tree/master/0781-rabbits-in-forest) |
 | [0910-smallest-range-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0910-smallest-range-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [0991-broken-calculator](https://github.com/fityfait001/DailyLeetCode/tree/master/0991-broken-calculator) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/fityfait001/DailyLeetCode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/fityfait001/DailyLeetCode/tree/master/0735-asteroid-collision) |
 | [0775-global-and-local-inversions](https://github.com/fityfait001/DailyLeetCode/tree/master/0775-global-and-local-inversions) |
+| [0781-rabbits-in-forest](https://github.com/fityfait001/DailyLeetCode/tree/master/0781-rabbits-in-forest) |
 | [0789-escape-the-ghosts](https://github.com/fityfait001/DailyLeetCode/tree/master/0789-escape-the-ghosts) |
 | [0812-largest-triangle-area](https://github.com/fityfait001/DailyLeetCode/tree/master/0812-largest-triangle-area) |
 | [0877-stone-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0877-stone-game) |
@@ -472,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0264-ugly-number-ii) |
 | [0652-find-duplicate-subtrees](https://github.com/fityfait001/DailyLeetCode/tree/master/0652-find-duplicate-subtrees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/fityfait001/DailyLeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0781-rabbits-in-forest](https://github.com/fityfait001/DailyLeetCode/tree/master/0781-rabbits-in-forest) |
 | [0869-reordered-power-of-2](https://github.com/fityfait001/DailyLeetCode/tree/master/0869-reordered-power-of-2) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/fityfait001/DailyLeetCode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -551,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/fityfait001/DailyLeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0775-global-and-local-inversions](https://github.com/fityfait001/DailyLeetCode/tree/master/0775-global-and-local-inversions) |
 | [0780-reaching-points](https://github.com/fityfait001/DailyLeetCode/tree/master/0780-reaching-points) |
+| [0781-rabbits-in-forest](https://github.com/fityfait001/DailyLeetCode/tree/master/0781-rabbits-in-forest) |
 | [0789-escape-the-ghosts](https://github.com/fityfait001/DailyLeetCode/tree/master/0789-escape-the-ghosts) |
 | [0812-largest-triangle-area](https://github.com/fityfait001/DailyLeetCode/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/fityfait001/DailyLeetCode/tree/master/0836-rectangle-overlap) |
