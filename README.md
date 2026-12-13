@@ -532,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0910-smallest-range-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0910-smallest-range-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/fityfait001/DailyLeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [0991-broken-calculator](https://github.com/fityfait001/DailyLeetCode/tree/master/0991-broken-calculator) |
+| [1025-divisor-game](https://github.com/fityfait001/DailyLeetCode/tree/master/1025-divisor-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1104-path-in-zigzag-labelled-binary-tree](https://github.com/fityfait001/DailyLeetCode/tree/master/1104-path-in-zigzag-labelled-binary-tree) |
 | [1131-maximum-of-absolute-value-expression](https://github.com/fityfait001/DailyLeetCode/tree/master/1131-maximum-of-absolute-value-expression) |
@@ -643,6 +644,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0650-2-keys-keyboard](https://github.com/fityfait001/DailyLeetCode/tree/master/0650-2-keys-keyboard) |
 | [0877-stone-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/fityfait001/DailyLeetCode/tree/master/0907-sum-of-subarray-minimums) |
+| [1025-divisor-game](https://github.com/fityfait001/DailyLeetCode/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/fityfait001/DailyLeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Minimax
 |  |
@@ -654,6 +656,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0292-nim-game) |
 | [0877-stone-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/fityfait001/DailyLeetCode/tree/master/1025-divisor-game) |
 ## Zero-Sum Game
 |  |
 | ------- |
@@ -698,6 +701,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/fityfait001/DailyLeetCode/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/fityfait001/DailyLeetCode/tree/master/1025-divisor-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -706,6 +710,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/fityfait001/DailyLeetCode/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/fityfait001/DailyLeetCode/tree/master/1025-divisor-game) |
 ## Data Stream
 |  |
 | ------- |
