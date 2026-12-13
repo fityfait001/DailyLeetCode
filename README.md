@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/fityfait001/DailyLeetCode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/fityfait001/DailyLeetCode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/fityfait001/DailyLeetCode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/fityfait001/DailyLeetCode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/fityfait001/DailyLeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/fityfait001/DailyLeetCode/tree/master/0088-merge-sorted-array) |
@@ -440,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/fityfait001/DailyLeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/fityfait001/DailyLeetCode/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/fityfait001/DailyLeetCode/tree/master/0060-permutation-sequence) |
+| [0066-plus-one](https://github.com/fityfait001/DailyLeetCode/tree/master/0066-plus-one) |
 | [0096-unique-binary-search-trees](https://github.com/fityfait001/DailyLeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0231-power-of-two](https://github.com/fityfait001/DailyLeetCode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/fityfait001/DailyLeetCode/tree/master/0263-ugly-number) |
