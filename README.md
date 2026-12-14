@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1720-decode-xored-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1720-decode-xored-array) |
 | [1732-find-the-highest-altitude](https://github.com/fityfait001/DailyLeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1814-count-nice-pairs-in-an-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/fityfait001/DailyLeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2094-finding-3-digit-even-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2104-sum-of-subarray-ranges](https://github.com/fityfait001/DailyLeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/fityfait001/DailyLeetCode/tree/master/2344-minimum-deletions-to-make-array-divisible) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/fityfait001/DailyLeetCode/tree/master/1020-number-of-enclaves) |
 | [1260-shift-2d-grid](https://github.com/fityfait001/DailyLeetCode/tree/master/1260-shift-2d-grid) |
 | [1572-matrix-diagonal-sum](https://github.com/fityfait001/DailyLeetCode/tree/master/1572-matrix-diagonal-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/fityfait001/DailyLeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Simulation
 |  |
 | ------- |
@@ -754,6 +756,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/fityfait001/DailyLeetCode/tree/master/0907-sum-of-subarray-minimums) |
 | [1025-divisor-game](https://github.com/fityfait001/DailyLeetCode/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/fityfait001/DailyLeetCode/tree/master/1137-n-th-tribonacci-number) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/fityfait001/DailyLeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Minimax
 |  |
 | ------- |
