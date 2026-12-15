@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0598-range-addition-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0598-range-addition-ii) |
 | [0622-design-circular-queue](https://github.com/fityfait001/DailyLeetCode/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0695-max-area-of-island](https://github.com/fityfait001/DailyLeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/fityfait001/DailyLeetCode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/fityfait001/DailyLeetCode/tree/master/0735-asteroid-collision) |
 | [0775-global-and-local-inversions](https://github.com/fityfait001/DailyLeetCode/tree/master/0775-global-and-local-inversions) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/fityfait001/DailyLeetCode/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0542-01-matrix) |
 | [0566-reshape-the-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0566-reshape-the-matrix) |
+| [0695-max-area-of-island](https://github.com/fityfait001/DailyLeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/fityfait001/DailyLeetCode/tree/master/0733-flood-fill) |
 | [0840-magic-squares-in-grid](https://github.com/fityfait001/DailyLeetCode/tree/master/0840-magic-squares-in-grid) |
 | [0883-projection-area-of-3d-shapes](https://github.com/fityfait001/DailyLeetCode/tree/master/0883-projection-area-of-3d-shapes) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0652-find-duplicate-subtrees](https://github.com/fityfait001/DailyLeetCode/tree/master/0652-find-duplicate-subtrees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/fityfait001/DailyLeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0672-bulb-switcher-ii) |
+| [0695-max-area-of-island](https://github.com/fityfait001/DailyLeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/fityfait001/DailyLeetCode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/fityfait001/DailyLeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/fityfait001/DailyLeetCode/tree/master/0785-is-graph-bipartite) |
@@ -372,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0623-add-one-row-to-tree](https://github.com/fityfait001/DailyLeetCode/tree/master/0623-add-one-row-to-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/fityfait001/DailyLeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/fityfait001/DailyLeetCode/tree/master/0672-bulb-switcher-ii) |
+| [0695-max-area-of-island](https://github.com/fityfait001/DailyLeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/fityfait001/DailyLeetCode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/fityfait001/DailyLeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/fityfait001/DailyLeetCode/tree/master/0785-is-graph-bipartite) |
@@ -977,6 +981,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/fityfait001/DailyLeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/fityfait001/DailyLeetCode/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/fityfait001/DailyLeetCode/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/fityfait001/DailyLeetCode/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/fityfait001/DailyLeetCode/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/fityfait001/DailyLeetCode/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/fityfait001/DailyLeetCode/tree/master/1971-find-if-path-exists-in-graph) |
