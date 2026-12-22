@@ -6,7 +6,6 @@ public:
             freq[c-'a']++;
         }
         sort(freq.begin(),freq.end());
-        
         return accumulate(freq.begin(),freq.end()-k,0);
     }
 };
