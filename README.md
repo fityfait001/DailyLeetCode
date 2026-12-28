@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/fityfait001/DailyLeetCode/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0402-remove-k-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/fityfait001/DailyLeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0412-fizz-buzz](https://github.com/fityfait001/DailyLeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/0415-add-strings) |
 | [0504-base-7](https://github.com/fityfait001/DailyLeetCode/tree/master/0504-base-7) |
 | [0537-complex-number-multiplication](https://github.com/fityfait001/DailyLeetCode/tree/master/0537-complex-number-multiplication) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/fityfait001/DailyLeetCode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/fityfait001/DailyLeetCode/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/fityfait001/DailyLeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/0415-add-strings) |
 | [0537-complex-number-multiplication](https://github.com/fityfait001/DailyLeetCode/tree/master/0537-complex-number-multiplication) |
 | [0566-reshape-the-matrix](https://github.com/fityfait001/DailyLeetCode/tree/master/0566-reshape-the-matrix) |
@@ -601,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0396-rotate-function](https://github.com/fityfait001/DailyLeetCode/tree/master/0396-rotate-function) |
 | [0400-nth-digit](https://github.com/fityfait001/DailyLeetCode/tree/master/0400-nth-digit) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/fityfait001/DailyLeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0412-fizz-buzz](https://github.com/fityfait001/DailyLeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/fityfait001/DailyLeetCode/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/fityfait001/DailyLeetCode/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/fityfait001/DailyLeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
