@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/fityfait001/DailyLeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/fityfait001/DailyLeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/fityfait001/DailyLeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/fityfait001/DailyLeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3731-find-missing-elements](https://github.com/fityfait001/DailyLeetCode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/fityfait001/DailyLeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/fityfait001/DailyLeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -799,6 +800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/fityfait001/DailyLeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/fityfait001/DailyLeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/fityfait001/DailyLeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/fityfait001/DailyLeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/fityfait001/DailyLeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Minimax
 |  |
@@ -933,6 +935,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/fityfait001/DailyLeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1486-xor-operation-in-an-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [1720-decode-xored-array](https://github.com/fityfait001/DailyLeetCode/tree/master/1720-decode-xored-array) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/fityfait001/DailyLeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -995,6 +998,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0802-find-eventual-safe-states](https://github.com/fityfait001/DailyLeetCode/tree/master/0802-find-eventual-safe-states) |
 | [1791-find-center-of-star-graph](https://github.com/fityfait001/DailyLeetCode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/fityfait001/DailyLeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/fityfait001/DailyLeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Trie
 |  |
 | ------- |
@@ -1044,6 +1048,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/fityfait001/DailyLeetCode/tree/master/0802-find-eventual-safe-states) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/fityfait001/DailyLeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
@@ -1161,4 +1166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/fityfait001/DailyLeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/fityfait001/DailyLeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
